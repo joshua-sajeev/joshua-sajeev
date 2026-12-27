@@ -16,7 +16,7 @@ I build reliable backend systems in Go and Python, exploring distributed systems
 
 - [GoQueue](https://github.com/joshua-sajeev/GoQueue) — PostgreSQL-backed distributed job queue
 - [TollGate](https://github.com/joshua-sajeev/tollgate) — Distributed gRPC rate limiter backed by Redis
-- [Paisa](https://github.com/joshua-sajeev/paisa) — Personal finance application built with Go and PostgreSQL
+- [Paisa](https://github.com/joshua-sajeev/paisa) — Personal finance tracker with a Python (FastAPI) backend and legacy Go backend, Next.js, and PostgreSQL
 
 ## Connect
 
